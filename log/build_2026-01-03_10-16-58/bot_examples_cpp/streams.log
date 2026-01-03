@@ -1,0 +1,19 @@
+[0.012s] Invoking command in '/home/limon/armbot/build/bot_examples_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/limon/armbot/install/bot_examples_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$ /usr/bin/cmake --build /home/limon/armbot/build/bot_examples_cpp -- -j16 -l16
+[0.036s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.217s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.237s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.242s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.250s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.258s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.298s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.299s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.358s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.400s] -- Found rclcpp_components: 28.1.13 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[0.420s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.430s] [31mCMake Error at CMakeLists.txt:18 (install):
+[0.431s]   install TARGETS given target "my_executor_runner" which does not exist.
+[0.431s] 
+[0.431s] [0m
+[0.497s] -- Configuring incomplete, errors occurred!
+[0.501s] gmake: *** [Makefile:308: cmake_check_build_system] Error 1
+[0.504s] Invoked command in '/home/limon/armbot/build/bot_examples_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/limon/armbot/install/bot_examples_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$ /usr/bin/cmake --build /home/limon/armbot/build/bot_examples_cpp -- -j16 -l16

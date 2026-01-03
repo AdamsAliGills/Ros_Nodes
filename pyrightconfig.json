@@ -1,0 +1,8 @@
+{
+  "extraPaths": [
+    "/opt/ros/jazzy/lib/python3.12/site-packages",
+    "install/lib/python3.12/site-packages"
+  ],
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "basic"
+}

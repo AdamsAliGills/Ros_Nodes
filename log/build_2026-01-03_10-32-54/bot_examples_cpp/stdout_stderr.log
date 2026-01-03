@@ -1,0 +1,21 @@
+[ 50%] Built target simple_subscriber
+[100%] Built target simple_publisher
+-- Install configuration: ""
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/lib/libsimple_publisher.so
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/lib/libsimple_subscriber.so
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/ament_index/resource_index/package_run_dependencies/bot_examples_cpp
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/ament_index/resource_index/parent_prefix_path/bot_examples_cpp
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/environment/ament_prefix_path.sh
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/environment/path.sh
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/environment/path.dsv
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/local_setup.bash
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/local_setup.sh
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/local_setup.zsh
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/local_setup.dsv
+-- Installing: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.dsv
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/ament_index/resource_index/packages/bot_examples_cpp
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/ament_index/resource_index/rclcpp_components/bot_examples_cpp
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/cmake/bot_examples_cppConfig.cmake
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/cmake/bot_examples_cppConfig-version.cmake
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.xml

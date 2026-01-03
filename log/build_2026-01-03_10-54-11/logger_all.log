@@ -1,0 +1,200 @@
+[0.061s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--cmake-args', '-DCMAKE_EXPORT_COMPILE_COMMANDS=ON']
+[0.061s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f07790b5100>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f0779215850>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f0779215850>>, mixin_verb=('build',))
+[0.086s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.087s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/limon/armbot'
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_cpp) by extensions ['ignore', 'ignore_ament_install']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_cpp) by extension 'ignore'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_cpp) by extension 'ignore_ament_install'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_cpp) by extensions ['colcon_pkg']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_cpp) by extension 'colcon_pkg'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_cpp) by extensions ['colcon_meta']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_cpp) by extension 'colcon_meta'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_cpp) by extensions ['ros']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_cpp) by extension 'ros'
+[0.106s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bot_examples_cpp' with type 'ros.ament_cmake' and name 'bot_examples_cpp'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_py) by extensions ['ignore', 'ignore_ament_install']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_py) by extension 'ignore'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_py) by extension 'ignore_ament_install'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_py) by extensions ['colcon_pkg']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_py) by extension 'colcon_pkg'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_py) by extensions ['colcon_meta']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_py) by extension 'colcon_meta'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_py) by extensions ['ros']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/bot_examples_py) by extension 'ros'
+[0.106s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bot_examples_py' with type 'ros.ament_python' and name 'bot_examples_py'
+[0.106s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.106s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.106s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.106s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.106s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.118s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/limon/armbot/install
+[0.119s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 315 installed packages in /opt/ros/jazzy
+[0.120s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_cpp' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON']'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_cpp' build argument 'cmake_target' from command line to 'None'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_cpp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_cpp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_cpp' build argument 'cmake_clean_first' from command line to 'False'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_cpp' build argument 'cmake_force_configure' from command line to 'False'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_cpp' build argument 'ament_cmake_args' from command line to 'None'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_cpp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_cpp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.141s] DEBUG:colcon.colcon_core.verb:Building package 'bot_examples_cpp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/limon/armbot/build/bot_examples_cpp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/limon/armbot/install/bot_examples_cpp', 'merge_install': False, 'path': '/home/limon/armbot/src/bot_examples_cpp', 'symlink_install': False, 'test_result_base': None}
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_py' build argument 'cmake_args' from command line to '['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON']'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_py' build argument 'cmake_target' from command line to 'None'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_py' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_py' build argument 'cmake_clean_cache' from command line to 'False'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_py' build argument 'cmake_clean_first' from command line to 'False'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_py' build argument 'cmake_force_configure' from command line to 'False'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_py' build argument 'ament_cmake_args' from command line to 'None'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_py' build argument 'catkin_cmake_args' from command line to 'None'
+[0.141s] Level 5:colcon.colcon_core.verb:set package 'bot_examples_py' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.141s] DEBUG:colcon.colcon_core.verb:Building package 'bot_examples_py' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/limon/armbot/build/bot_examples_py', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_EXPORT_COMPILE_COMMANDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/limon/armbot/install/bot_examples_py', 'merge_install': False, 'path': '/home/limon/armbot/src/bot_examples_py', 'symlink_install': False, 'test_result_base': None}
+[0.141s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.142s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.142s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/limon/armbot/src/bot_examples_cpp' with build type 'ament_cmake'
+[0.142s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/limon/armbot/src/bot_examples_cpp'
+[0.143s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.143s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.143s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.146s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/limon/armbot/src/bot_examples_py' with build type 'ament_python'
+[0.146s] Level 1:colcon.colcon_core.shell:create_environment_hook('bot_examples_py', 'ament_prefix_path')
+[0.146s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/hook/ament_prefix_path.ps1'
+[0.147s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/hook/ament_prefix_path.dsv'
+[0.147s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/hook/ament_prefix_path.sh'
+[0.148s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.148s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.153s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/limon/armbot/build/bot_examples_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/limon/armbot/install/bot_examples_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$ /usr/bin/cmake --build /home/limon/armbot/build/bot_examples_cpp -- -j16 -l16
+[0.322s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/limon/armbot/src/bot_examples_py'
+[0.322s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.322s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.622s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/limon/armbot/src/bot_examples_py': DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$ PYTHONPATH=/home/limon/armbot/build/bot_examples_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/limon/armbot/install/bot_examples_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bot_examples_py build --build-base /home/limon/armbot/build/bot_examples_py/build install --record /home/limon/armbot/build/bot_examples_py/install.log --single-version-externally-managed install_data
+[0.965s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/limon/armbot/src/bot_examples_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$ PYTHONPATH=/home/limon/armbot/build/bot_examples_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/limon/armbot/install/bot_examples_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bot_examples_py build --build-base /home/limon/armbot/build/bot_examples_py/build install --record /home/limon/armbot/build/bot_examples_py/install.log --single-version-externally-managed install_data
+[0.966s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_py' for CMake module files
+[0.967s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_py' for CMake config files
+[0.967s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_py/lib'
+[0.967s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_py/bin'
+[0.968s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_py/lib/pkgconfig/bot_examples_py.pc'
+[0.968s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_py/lib/python3.12/site-packages'
+[0.968s] Level 1:colcon.colcon_core.shell:create_environment_hook('bot_examples_py', 'pythonpath')
+[0.968s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/hook/pythonpath.ps1'
+[0.968s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/hook/pythonpath.dsv'
+[0.968s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/hook/pythonpath.sh'
+[0.969s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_py/bin'
+[0.969s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bot_examples_py)
+[0.969s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/package.ps1'
+[0.970s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/package.dsv'
+[0.970s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/package.sh'
+[0.970s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/package.bash'
+[0.971s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_py/share/bot_examples_py/package.zsh'
+[0.971s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/limon/armbot/install/bot_examples_py/share/colcon-core/packages/bot_examples_py)
+[4.995s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/limon/armbot/build/bot_examples_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/limon/armbot/install/bot_examples_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$ /usr/bin/cmake --build /home/limon/armbot/build/bot_examples_cpp -- -j16 -l16
+[5.003s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/limon/armbot/build/bot_examples_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/limon/armbot/install/bot_examples_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$ /usr/bin/cmake --install /home/limon/armbot/build/bot_examples_cpp
+[5.037s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bot_examples_cpp)
+[5.037s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp' for CMake module files
+[5.041s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp' for CMake config files
+[5.042s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/limon/armbot/build/bot_examples_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/limon/armbot/install/bot_examples_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$ /usr/bin/cmake --install /home/limon/armbot/build/bot_examples_cpp
+[5.042s] Level 1:colcon.colcon_core.shell:create_environment_hook('bot_examples_cpp', 'cmake_prefix_path')
+[5.042s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/cmake_prefix_path.ps1'
+[5.043s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/cmake_prefix_path.dsv'
+[5.044s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/cmake_prefix_path.sh'
+[5.045s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp/lib'
+[5.045s] Level 1:colcon.colcon_core.shell:create_environment_hook('bot_examples_cpp', 'ld_library_path_lib')
+[5.045s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/ld_library_path_lib.ps1'
+[5.046s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/ld_library_path_lib.dsv'
+[5.046s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/ld_library_path_lib.sh'
+[5.047s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp/bin'
+[5.047s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp/lib/pkgconfig/bot_examples_cpp.pc'
+[5.047s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp/lib/python3.12/site-packages'
+[5.048s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp/bin'
+[5.048s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.ps1'
+[5.049s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.dsv'
+[5.050s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.sh'
+[5.050s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.bash'
+[5.051s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.zsh'
+[5.051s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/limon/armbot/install/bot_examples_cpp/share/colcon-core/packages/bot_examples_cpp)
+[5.052s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bot_examples_cpp)
+[5.052s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp' for CMake module files
+[5.053s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp' for CMake config files
+[5.053s] Level 1:colcon.colcon_core.shell:create_environment_hook('bot_examples_cpp', 'cmake_prefix_path')
+[5.053s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/cmake_prefix_path.ps1'
+[5.054s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/cmake_prefix_path.dsv'
+[5.054s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/cmake_prefix_path.sh'
+[5.055s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp/lib'
+[5.055s] Level 1:colcon.colcon_core.shell:create_environment_hook('bot_examples_cpp', 'ld_library_path_lib')
+[5.056s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/ld_library_path_lib.ps1'
+[5.056s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/ld_library_path_lib.dsv'
+[5.057s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/hook/ld_library_path_lib.sh'
+[5.057s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp/bin'
+[5.057s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp/lib/pkgconfig/bot_examples_cpp.pc'
+[5.058s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp/lib/python3.12/site-packages'
+[5.058s] Level 1:colcon.colcon_core.environment:checking '/home/limon/armbot/install/bot_examples_cpp/bin'
+[5.059s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.ps1'
+[5.059s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.dsv'
+[5.060s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.sh'
+[5.061s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.bash'
+[5.062s] INFO:colcon.colcon_core.shell:Creating package script '/home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.zsh'
+[5.062s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/limon/armbot/install/bot_examples_cpp/share/colcon-core/packages/bot_examples_cpp)
+[5.063s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[5.064s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[5.064s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[5.064s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[5.075s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[5.075s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[5.075s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[5.077s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[5.077s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[5.078s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/limon/armbot/install/local_setup.ps1'
+[5.079s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/limon/armbot/install/_local_setup_util_ps1.py'
+[5.082s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/limon/armbot/install/setup.ps1'
+[5.083s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/limon/armbot/install/local_setup.sh'
+[5.085s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/limon/armbot/install/_local_setup_util_sh.py'
+[5.086s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/limon/armbot/install/setup.sh'
+[5.088s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/limon/armbot/install/local_setup.bash'
+[5.089s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/limon/armbot/install/setup.bash'
+[5.090s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/limon/armbot/install/local_setup.zsh'
+[5.091s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/limon/armbot/install/setup.zsh'

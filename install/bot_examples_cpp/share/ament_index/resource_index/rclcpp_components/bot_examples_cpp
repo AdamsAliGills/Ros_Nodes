@@ -1,0 +1,2 @@
+bot_examples_cpp::SimplePublisher;lib/libsimple_publisher.so
+bot_examples_cpp::SimpleSubscriber;lib/libsimple_subscriber.so

@@ -1,0 +1,43 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found rclcpp_components: 28.1.13 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/limon/armbot/build/bot_examples_cpp
+[ 25%] [32mBuilding CXX object CMakeFiles/simple_subscriber.dir/src/simple_subscriber.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/simple_publisher.dir/src/simple_publisher.cpp.o[0m
+[ 75%] [32m[1mLinking CXX shared library libsimple_publisher.so[0m
+[ 75%] Built target simple_publisher
+[100%] [32m[1mLinking CXX shared library libsimple_subscriber.so[0m
+[100%] Built target simple_subscriber
+-- Install configuration: ""
+-- Installing: /home/limon/armbot/install/bot_examples_cpp/lib/libsimple_publisher.so
+-- Set non-toolchain portion of runtime path of "/home/limon/armbot/install/bot_examples_cpp/lib/libsimple_publisher.so" to ""
+-- Installing: /home/limon/armbot/install/bot_examples_cpp/lib/libsimple_subscriber.so
+-- Set non-toolchain portion of runtime path of "/home/limon/armbot/install/bot_examples_cpp/lib/libsimple_subscriber.so" to ""
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/launch
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/launch/main.launch.py
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/ament_index/resource_index/package_run_dependencies/bot_examples_cpp
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/ament_index/resource_index/parent_prefix_path/bot_examples_cpp
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/environment/ament_prefix_path.sh
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/environment/path.sh
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/environment/path.dsv
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/local_setup.bash
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/local_setup.sh
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/local_setup.zsh
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/local_setup.dsv
+-- Installing: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.dsv
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/ament_index/resource_index/packages/bot_examples_cpp
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/ament_index/resource_index/rclcpp_components/bot_examples_cpp
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/cmake/bot_examples_cppConfig.cmake
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/cmake/bot_examples_cppConfig-version.cmake
+-- Up-to-date: /home/limon/armbot/install/bot_examples_cpp/share/bot_examples_cpp/package.xml

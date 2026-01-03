@@ -1,0 +1,32 @@
+[0.461s] Invoking command in '/home/limon/armbot/src/bot_examples_py': DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$ PYTHONPATH=/home/limon/armbot/build/bot_examples_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/limon/armbot/install/bot_examples_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bot_examples_py build --build-base /home/limon/armbot/build/bot_examples_py/build install --record /home/limon/armbot/build/bot_examples_py/install.log --single-version-externally-managed install_data
+[0.598s] running egg_info
+[0.598s] creating ../../build/bot_examples_py/bot_examples_py.egg-info
+[0.608s] writing ../../build/bot_examples_py/bot_examples_py.egg-info/PKG-INFO
+[0.608s] writing dependency_links to ../../build/bot_examples_py/bot_examples_py.egg-info/dependency_links.txt
+[0.608s] writing requirements to ../../build/bot_examples_py/bot_examples_py.egg-info/requires.txt
+[0.608s] writing top-level names to ../../build/bot_examples_py/bot_examples_py.egg-info/top_level.txt
+[0.609s] writing manifest file '../../build/bot_examples_py/bot_examples_py.egg-info/SOURCES.txt'
+[0.625s] reading manifest file '../../build/bot_examples_py/bot_examples_py.egg-info/SOURCES.txt'
+[0.626s] writing manifest file '../../build/bot_examples_py/bot_examples_py.egg-info/SOURCES.txt'
+[0.626s] running build
+[0.626s] running build_py
+[0.626s] creating /home/limon/armbot/build/bot_examples_py/build
+[0.626s] creating /home/limon/armbot/build/bot_examples_py/build/lib
+[0.626s] creating /home/limon/armbot/build/bot_examples_py/build/lib/bot_examples_py
+[0.626s] copying bot_examples_py/__init__.py -> /home/limon/armbot/build/bot_examples_py/build/lib/bot_examples_py
+[0.626s] running install
+[0.630s] running install_lib
+[0.639s] creating /home/limon/armbot/install/bot_examples_py/lib/python3.12/site-packages/bot_examples_py
+[0.639s] copying /home/limon/armbot/build/bot_examples_py/build/lib/bot_examples_py/__init__.py -> /home/limon/armbot/install/bot_examples_py/lib/python3.12/site-packages/bot_examples_py
+[0.639s] byte-compiling /home/limon/armbot/install/bot_examples_py/lib/python3.12/site-packages/bot_examples_py/__init__.py to __init__.cpython-312.pyc
+[0.639s] running install_data
+[0.639s] creating /home/limon/armbot/install/bot_examples_py/share/ament_index
+[0.639s] creating /home/limon/armbot/install/bot_examples_py/share/ament_index/resource_index
+[0.639s] creating /home/limon/armbot/install/bot_examples_py/share/ament_index/resource_index/packages
+[0.639s] copying resource/bot_examples_py -> /home/limon/armbot/install/bot_examples_py/share/ament_index/resource_index/packages
+[0.639s] copying package.xml -> /home/limon/armbot/install/bot_examples_py/share/bot_examples_py
+[0.639s] running install_egg_info
+[0.649s] Copying ../../build/bot_examples_py/bot_examples_py.egg-info to /home/limon/armbot/install/bot_examples_py/lib/python3.12/site-packages/bot_examples_py-0.0.0-py3.12.egg-info
+[0.649s] running install_scripts
+[0.715s] writing list of installed files to '/home/limon/armbot/build/bot_examples_py/install.log'
+[0.732s] Invoked command in '/home/limon/armbot/src/bot_examples_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$ PYTHONPATH=/home/limon/armbot/build/bot_examples_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/limon/armbot/install/bot_examples_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bot_examples_py build --build-base /home/limon/armbot/build/bot_examples_py/build install --record /home/limon/armbot/build/bot_examples_py/install.log --single-version-externally-managed install_data
